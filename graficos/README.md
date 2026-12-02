@@ -1,10 +1,11 @@
-# Gráficos estadísticos
+# Gráficos y tablas en imagen
 
-Esta carpeta contiene las representaciones visuales del análisis de datos sobre estrés académico en estudiantes universitarios de fisioterapia.
+Esta carpeta reúne las imágenes de las tablas del estudio sobre estrés académico en estudiantes universitarios de fisioterapia (*Revista Horizontes*, Vol. 9, Nro. 36, 2025, Díaz y Chero, n = 204):
 
-## Tipos de gráficos
-- Gráficos de barras.
-- Histogramas.
-- Diagramas de dispersión.
-- Diagramas de caja.
-- Gráficos de líneas.
+* `tabla1.jpeg` — Variable de estudio: Estrés académico general.
+* `tabla2.jpeg` — Dimensión estresores.
+* `tabla3.jpeg` — Dimensión síntomas o reacciones.
+* `tabla4.jpeg` — Dimensión estrategias de afrontamiento.
+* `tabla5.jpeg` — Estresores específicos.
+* `tabla6.jpeg` — Síntomas y reacciones / análisis por dimensión.
+* `tabla7.jpeg` — Estrategias de afrontamiento.
