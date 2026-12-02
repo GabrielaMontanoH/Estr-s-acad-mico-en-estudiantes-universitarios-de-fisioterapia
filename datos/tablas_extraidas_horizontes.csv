@@ -1,0 +1,42 @@
+tabla,categoria,subcategoria,frecuencia,porcentaje,porcentaje_valido,porcentaje_acumulado
+Tabla 1 - Estres academico,Estres leve,,4,2.0,2.0,2.0
+Tabla 1 - Estres academico,Estres moderado,,152,74.5,74.5,76.5
+Tabla 1 - Estres academico,Estres severo,,48,23.5,23.5,100.0
+Tabla 2 - Dimension estresores,Estres leve,,3,1.5,1.5,1.5
+Tabla 2 - Dimension estresores,Estres moderado,,130,63.7,63.7,65.2
+Tabla 2 - Dimension estresores,Estres severo,,71,34.8,34.8,100.0
+Tabla 3 - Dimension sintomas o reacciones,Estres leve,,25,12.3,12.3,12.3
+Tabla 3 - Dimension sintomas o reacciones,Estres moderado,,141,69.1,69.1,81.4
+Tabla 3 - Dimension sintomas o reacciones,Estres severo,,38,18.6,18.6,100.0
+Tabla 4 - Dimension estrategias de afrontamiento,Estres leve,,10,4.9,4.9,4.9
+Tabla 4 - Dimension estrategias de afrontamiento,Estres moderado,,166,81.4,81.4,86.3
+Tabla 4 - Dimension estrategias de afrontamiento,Estres severo,,28,13.7,13.7,100.0
+Tabla 5 - Estresores,Evaluaciones de los docentes,,NA,42.6,NA,NA
+Tabla 5 - Estresores,Sobrecarga de tareas y trabajos academicos,,NA,40.7,NA,NA
+Tabla 5 - Estresores,No entender temas abordados en clase,,NA,39.7,NA,NA
+Tabla 5 - Estresores,Tiempo limitado para desarrollar el trabajo,,NA,39.7,NA,NA
+Tabla 5 - Estresores,Participacion en clase,,NA,39.2,NA,NA
+Tabla 5 - Estresores,Personalidad y caracter del docente,,NA,36.8,NA,NA
+Tabla 5 - Estresores,Competencia con los companeros del grupo,,NA,36.3,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Fatiga cronica,NA,32.4,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Problemas de digestion dolor abdominal o diarreas,NA,32.8,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Morderse las unas rascarse,NA,31.4,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Trastornos en el sueno,NA,30.9,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Dolores de cabeza o migranas,NA,28.9,NA,NA
+Tabla 6 - Sintomas,Reacciones fisicas,Somnolencia o mayor necesidad de dormir,NA,28.4,NA,NA
+Tabla 6 - Sintomas,Reacciones psicologicas,Problemas de concentracion,NA,43.6,NA,NA
+Tabla 6 - Sintomas,Reacciones psicologicas,Inquietud,NA,39.2,NA,NA
+Tabla 6 - Sintomas,Reacciones psicologicas,Ansiedad angustia o desesperacion,NA,36.3,NA,NA
+Tabla 6 - Sintomas,Reacciones psicologicas,Sentimiento de agresividad o aumento de irritabilidad,NA,34.8,NA,NA
+Tabla 6 - Sintomas,Reacciones psicologicas,Sentimiento de depresion y tristeza,NA,32.4,NA,NA
+Tabla 6 - Sintomas,Reacciones comportamentales,Desgano para realizar las labores academicas,NA,38.2,NA,NA
+Tabla 6 - Sintomas,Reacciones comportamentales,Conflictos o tendencias para polemizar o discutir,NA,36.8,NA,NA
+Tabla 6 - Sintomas,Reacciones comportamentales,Aislamiento de los demas,NA,31.4,NA,NA
+Tabla 6 - Sintomas,Reacciones comportamentales,Aumento o reduccion del consumo de alimentos,NA,28.4,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Elaboracion de un plan y ejecucion de tareas,,NA,44.1,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Tiempo limitado para desarrollar el trabajo,,NA,39.7,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Busqueda de informacion sobre la situacion,,NA,38.2,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Elogios a si mismo,,NA,37.3,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Habilidad asertiva,,NA,36.3,NA,NA
+Tabla 7 - Estrategias de afrontamiento,Ventilacion y confidences,,NA,32.4,NA,NA
+Tabla 7 - Estrategias de afrontamiento,La religiosidad,,NA,29.9,NA,NA
