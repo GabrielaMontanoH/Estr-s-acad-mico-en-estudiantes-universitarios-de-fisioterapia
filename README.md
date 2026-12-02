@@ -1,7 +1,13 @@
 # Estr-s-acad-mico-en-estudiantes-universitarios-de-fisioterapia
 Proyecto académico de tabulación y análisis estadístico sobre estrés académico en estudiantes de fisioterapia.
 
-# Estrés académico en estudiantes universitarios de fisioterapia
+# Estr-s-acad-mico-en-estudiantes-universitarios-de-fisioterapia
+
+**Estudiante:** Gabriela Mercedes Montano Hidalgo (`@GabrielaMontanoH`)  
+**Carrera / Institución:** Medicina — Universidad Privada San Juan Bautista (UPSJB)
+**Docente:** Segundo Vicente Castro Lopez
+
+Proyecto académico de tabulación y análisis estadístico sobre estrés académico en estudiantes universitarios de fisioterapia.
 
 ## Descripción del proyecto
 Repositorio destinado a la sistematización, tabulación y análisis estadístico de datos sobre el estrés académico en estudiantes universitarios de fisioterapia, tomando como referencia literatura científica publicada en *Revista Horizontes*.
