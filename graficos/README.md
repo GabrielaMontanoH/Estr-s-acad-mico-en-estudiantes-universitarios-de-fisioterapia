@@ -8,4 +8,3 @@ Esta carpeta contiene las representaciones visuales del análisis de datos sobre
 - Diagramas de dispersión.
 - Diagramas de caja.
 - Gráficos de líneas.
-- 
