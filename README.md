@@ -30,4 +30,4 @@ Sistematizar los procedimientos de análisis estadístico sobre los niveles, est
 5. Interpretación y redacción de conclusiones.
 
 ## Estado del proyecto
-En desarrollo.
+Completado
