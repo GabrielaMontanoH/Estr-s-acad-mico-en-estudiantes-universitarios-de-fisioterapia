@@ -3,7 +3,8 @@ Proyecto académico de tabulación y análisis estadístico sobre estrés acadé
 
 # Estr-s-acad-mico-en-estudiantes-universitarios-de-fisioterapia
 
-**Estudiante:** Gabriela Mercedes Montano Hidalgo (`@GabrielaMontanoH`)  
+**Estudiante:** Gabriela Mercedes Montano Hidalgo (`@GabrielaMontanoH`)     
+**GRUPO:** Grupo 10
 **Carrera / Institución:** Medicina — Universidad Privada San Juan Bautista (UPSJB)       
 **Docente:** Segundo Vicente Castro Lopez
 
